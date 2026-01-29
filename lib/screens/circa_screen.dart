@@ -107,7 +107,7 @@ class CircaScreenState extends State<CircaScreen>
             ),
             AnimatedBuilder(
               animation: rotationController,
-              builder: (_, __) {
+              builder: (_, _) {
                 final rotationAngle = rotationController.value * 2 * pi;
                 final offsets = List.generate(itemCount, (i) {
                   final baseAngle = (2 * pi / itemCount) * i;
